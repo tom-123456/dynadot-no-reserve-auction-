@@ -27,11 +27,11 @@ body{font-family:"Poppins",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"H
 .bg b:nth-child(3){width:340px;height:340px;background:#7dd3fc;bottom:-100px;left:15%}
 .bg b:nth-child(4){width:240px;height:240px;background:#bae6fd;top:55%;left:-60px;opacity:.3}
 header{position:-webkit-sticky;position:sticky;top:0;z-index:10;padding-top:env(safe-area-inset-top);background:rgba(226,239,255,.85);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid rgba(37,99,235,.18)}
-.nav{max-width:860px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:3px 16px}
-.nav span{font-size:.8rem;font-weight:700;letter-spacing:.3px;background:linear-gradient(90deg,#2563eb,#7c3aed,#ec4899,#2563eb);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#2563eb;animation:flash 2.4s linear infinite,blink 1.2s ease-in-out infinite}
+.nav{max-width:860px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:5px 16px}
+.nav span{font-size:.98rem;font-weight:800;letter-spacing:.3px;background:linear-gradient(90deg,#2563eb,#7c3aed,#ec4899,#2563eb);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#2563eb;animation:flash 2.4s linear infinite,blink 1.2s ease-in-out infinite}
 @keyframes flash{0%{background-position:0% 0}100%{background-position:250% 0}}
-@keyframes blink{0%,100%{opacity:1}50%{opacity:.45}}
-.ends{display:inline-flex;align-items:center;gap:7px;font-size:.64rem;font-weight:700;color:#b91c1c;background:#fee2e2;border:1px solid #fca5a5;padding:2px 9px;border-radius:99px;white-space:nowrap}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.8}}
+.ends{display:inline-flex;align-items:center;gap:7px;font-size:.8rem;font-weight:800;color:#991b1b;background:#fee2e2;border:1px solid #f87171;padding:3px 12px;border-radius:99px;white-space:nowrap}
 .ends i{width:7px;height:7px;border-radius:50%;background:#ef4444;animation:p 1.4s infinite}
 @keyframes p{0%{box-shadow:0 0 0 0 rgba(239,68,68,.6)}100%{box-shadow:0 0 0 8px rgba(239,68,68,0)}}
 main{position:relative;z-index:1;max-width:860px;margin:0 auto;padding:34px 16px 20px}
@@ -90,8 +90,8 @@ footer{position:relative;z-index:1;text-align:center;color:#8a8ea8;font-size:.78
 @supports not ((-webkit-backdrop-filter:blur(1px)) or (backdrop-filter:blur(1px))){.row{background:#fff}header{background:#e6f1ff}}
 @media(max-width:620px){
  main{padding-top:24px}
- .nav{-webkit-flex-wrap:wrap;flex-wrap:wrap;justify-content:center;text-align:center;padding:3px 12px}
- .nav span{font-size:.76rem}
+ .nav{-webkit-flex-wrap:wrap;flex-wrap:wrap;justify-content:center;text-align:center;padding:5px 12px}
+ .nav span{font-size:.9rem}
  .row{-webkit-flex-wrap:wrap;flex-wrap:wrap;padding:15px}
  .row>*+*{margin-left:0}
  .logo{width:46px;height:46px;margin-right:14px}
@@ -101,7 +101,7 @@ footer{position:relative;z-index:1;text-align:center;color:#8a8ea8;font-size:.78
 @media(min-width:621px) and (max-width:1024px){
  main{max-width:760px;padding:30px 24px 20px}
  .row{padding:18px 22px}
- .nav{max-width:760px;padding:4px 24px}
+ .nav{max-width:760px;padding:6px 24px}
 }
 @media(min-width:1200px){
  main{max-width:960px;padding-top:44px}
@@ -116,8 +116,8 @@ footer{position:relative;z-index:1;text-align:center;color:#8a8ea8;font-size:.78
  .logo svg{width:23px;height:23px}
  a.d{font-size:1.1rem}
  .info{-webkit-flex:1 1 calc(100% - 54px);flex:1 1 calc(100% - 54px)}
- .nav span{font-size:.72rem}
- .ends{font-size:.6rem}
+ .nav span{font-size:.84rem}
+ .ends{font-size:.72rem}
 }
 @media(max-width:560px){
  .hero{max-width:84%}
